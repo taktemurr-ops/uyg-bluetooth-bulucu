@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: c5a63e562ea8c7f2d0bc5039f9c607c0cef851f7
   arac_motoru:
     git:
       url: https://github.com/taktemurr-ops/arac-motoru
-      ref: d69636963cdad551f65c76a444c4d90efbae07ea
+      ref: 5e4284174340f63e720b04edfbb76dca379c9fe6
 
 dev_dependencies:
   flutter_test:
